@@ -1,0 +1,24 @@
+# Kotak Neo Order Flow Implementation Tasks
+
+- [x] Initialize Project Environment
+  - [x] Create project directory (`kotak_order_flow`)
+  - [x] Set up Python virtual environment
+  - [x] Install dependencies (`neo-api-client`, `pandas`, `streamlit`, `plotly`, `python-dotenv`)
+- [x] Create Core Trading Module
+  - [x] `config.py` (Environment variables)
+  - [x] `.env.example` (Template for Kotak API credentials)
+  - [x] `kotak_client.py` (Kotak Neo API authentication and session management)
+  - [x] WebSocket connection for live tick data
+- [x] Build Order Flow Engine
+  - [x] `order_flow_engine.py` (Core logic)
+  - [x] Tick categorization (Buy/Sell classification based on bid/ask or uptick/downtick)
+  - [x] Cumulative Volume Delta (CVD) calculation
+  - [x] Volume Profile aggregation
+- [x] Develop Frontend Dashboard
+  - [x] `dashboard.py` (Streamlit application)
+  - [x] Price chart with footprint/volume overlay
+  - [x] CVD visualization
+  - [x] Trading controls (Order placement interface)
+- [x] Testing & Verification
+  - [x] Local tests with mock data
+  - [x] Provide instructions for live testing

@@ -1,0 +1,6 @@
+{
+  "artifactType":  "ARTIFACT_TYPE_IMPLEMENTATION_PLAN",
+  "summary":  "Initial implementation plan for Indian Stock Market Order Flow application. Includes architecture outline and critical questions for the user regarding broker selection, tech stack, and specific use case.",
+  "updatedAt":  "2026-04-21T19:09:56.309007200Z",
+  "requestFeedback":  true
+}
